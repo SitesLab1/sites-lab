@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Se o endereço do site mudar, troque a linha abaixo
+Sitemap: https://siteslab1.github.io/sites-lab/sitemap.xml
