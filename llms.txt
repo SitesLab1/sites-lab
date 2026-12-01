@@ -1,0 +1,15 @@
+# Sites Lab
+
+> Criamos Landing Pages sob medida para pequenos negócios no Brasil. A confecção parte de R$ 399,90. O orçamento é pedido pelo Instagram.
+
+## Páginas principais
+- [Início](https://siteslab1.github.io/sites-lab/): serviços, projetos, como funciona e dúvidas frequentes
+- [Para o seu negócio](https://siteslab1.github.io/sites-lab/nichos/): páginas por ramo de atividade
+- [Landing Page para dentistas](https://siteslab1.github.io/sites-lab/nichos/landing-page-para-dentistas/)
+- [Landing Page para restaurantes](https://siteslab1.github.io/sites-lab/nichos/landing-page-para-restaurantes/)
+- [Landing Page para salões de beleza](https://siteslab1.github.io/sites-lab/nichos/landing-page-para-saloes-de-beleza/)
+
+## Contato
+- Instagram: https://www.instagram.com/sites_lab01/
+- E-mail: siteselling2010@gmail.com
+- Atendimento: segunda a sexta, 16:00 às 21:00; sábado, 14:30 às 21:00 (horário de Brasília)

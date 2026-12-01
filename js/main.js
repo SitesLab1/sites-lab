@@ -138,11 +138,11 @@ if (toggle && nav) {
 }
 
 /* ---------- Cabeçalho com fundo ao rolar + botão flutuante ---------- */
-const fab = document.querySelector(".fab");
+const fabs = document.querySelectorAll(".fab");
 function onScroll() {
   const y = window.scrollY;
   if (header) header.classList.toggle("scrolled", y > 10);
-  if (fab) fab.classList.toggle("show", y > 600);
+  fabs.forEach(f => f.classList.toggle("show", y > 600));
 }
 window.addEventListener("scroll", onScroll, { passive: true });
 onScroll();
