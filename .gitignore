@@ -1,0 +1,8 @@
+node_modules
+.DS_Store
+Thumbs.db
+prompt-site-sites-lab.md
+CLAUDE.md
+
+graphify-out/
+servir.py

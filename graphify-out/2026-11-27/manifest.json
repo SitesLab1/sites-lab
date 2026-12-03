@@ -1,0 +1,278 @@
+{
+  "js/main.js": {
+    "mtime": 1795739285.7426097,
+    "seen": 1795817268.0505762,
+    "ast_hash": "45061bc6f250d98c5e24cd66a218bf18",
+    "semantic_hash": "45061bc6f250d98c5e24cd66a218bf18"
+  },
+  "js/scene.js": {
+    "mtime": 1795737636.14149,
+    "seen": 1795817268.0505762,
+    "ast_hash": "96efed9253fd3e989312482bc935226b",
+    "semantic_hash": "96efed9253fd3e989312482bc935226b"
+  },
+  "404.html": {
+    "mtime": 1795737458.3257084,
+    "seen": 1795817268.0505762,
+    "ast_hash": "d74395858226478b128866789724d548",
+    "semantic_hash": "d74395858226478b128866789724d548"
+  },
+  "README.md": {
+    "mtime": 1795739279.914073,
+    "seen": 1795817268.0505762,
+    "ast_hash": "7488afe68964483c644119bb33507d13",
+    "semantic_hash": "7488afe68964483c644119bb33507d13"
+  },
+  "index.html": {
+    "mtime": 1795739974.976047,
+    "seen": 1795817268.0505762,
+    "ast_hash": "5c8658442f74687475fd9754921dd03d",
+    "semantic_hash": "5c8658442f74687475fd9754921dd03d"
+  },
+  "robots.txt": {
+    "mtime": 1795702174.630811,
+    "seen": 1795817268.0505762,
+    "ast_hash": "913ad5ef11fa19e3f3dfe50106dcb36b",
+    "semantic_hash": "913ad5ef11fa19e3f3dfe50106dcb36b"
+  },
+  "assets/video/hero-loop-960.mp4": {
+    "mtime": 1795737047.145133,
+    "seen": 1795817268.0505762,
+    "ast_hash": "4c1f7d5e697f5fd63b11e51d1a83ff85",
+    "semantic_hash": "4c1f7d5e697f5fd63b11e51d1a83ff85"
+  },
+  "assets/video/hero-loop.mp4": {
+    "mtime": 1795737046.2215493,
+    "seen": 1795817268.0505762,
+    "ast_hash": "57b92a7caf42a1d4b6c12e571097a98c",
+    "semantic_hash": "57b92a7caf42a1d4b6c12e571097a98c"
+  },
+  "apple-touch-icon.png": {
+    "mtime": 1795611850.0504904,
+    "seen": 1795817411.4302921,
+    "ast_hash": "1680acac69bef831f2ff9b02c1b1b9f9",
+    "semantic_hash": "1680acac69bef831f2ff9b02c1b1b9f9"
+  },
+  "assets/icon.png": {
+    "mtime": 1795611850.0288992,
+    "seen": 1795817411.4302921,
+    "ast_hash": "a72abb3c11a3cafa326ef423af52313e",
+    "semantic_hash": "a72abb3c11a3cafa326ef423af52313e"
+  },
+  "assets/img/404-600.webp": {
+    "mtime": 1795737037.041751,
+    "seen": 1795817411.4302921,
+    "ast_hash": "6b9b76a19cea30a772d984cf7fc8035f",
+    "semantic_hash": "6b9b76a19cea30a772d984cf7fc8035f"
+  },
+  "assets/img/contato-1600.webp": {
+    "mtime": 1795737036.7744806,
+    "seen": 1795817411.4302921,
+    "ast_hash": "6f0ecea0dd8b6603cb3acd1852e58cf3",
+    "semantic_hash": "6f0ecea0dd8b6603cb3acd1852e58cf3"
+  },
+  "assets/img/contato-960.webp": {
+    "mtime": 1795737036.5621858,
+    "seen": 1795817411.4302921,
+    "ast_hash": "ad39f168a7d5822af0822b522fa89e6f",
+    "semantic_hash": "ad39f168a7d5822af0822b522fa89e6f"
+  },
+  "assets/img/em-breve-1000.webp": {
+    "mtime": 1795737036.9535363,
+    "seen": 1795817411.4302921,
+    "ast_hash": "a01e9f2a62e3376c555fea1e04360284",
+    "semantic_hash": "a01e9f2a62e3376c555fea1e04360284"
+  },
+  "assets/img/em-breve-600.webp": {
+    "mtime": 1795737036.8450406,
+    "seen": 1795817411.4302921,
+    "ast_hash": "1e0faba1865e33516c437948a11fa0db",
+    "semantic_hash": "1e0faba1865e33516c437948a11fa0db"
+  },
+  "assets/img/faixa-conecte-480.webp": {
+    "mtime": 1795737034.3217356,
+    "seen": 1795817411.4302921,
+    "ast_hash": "83ebaea2c5da02a5e12d251579e44d0e",
+    "semantic_hash": "83ebaea2c5da02a5e12d251579e44d0e"
+  },
+  "assets/img/faixa-cresca-480.webp": {
+    "mtime": 1795737034.3777978,
+    "seen": 1795817411.4302921,
+    "ast_hash": "ce4cb9b1980e3f5a72ec67c2354e5a45",
+    "semantic_hash": "ce4cb9b1980e3f5a72ec67c2354e5a45"
+  },
+  "assets/img/faixa-crie-480.webp": {
+    "mtime": 1795737034.2616813,
+    "seen": 1795817411.4302921,
+    "ast_hash": "2d523eb8c0bcf84290a851477305b3fb",
+    "semantic_hash": "2d523eb8c0bcf84290a851477305b3fb"
+  },
+  "assets/img/hero-1600.webp": {
+    "mtime": 1795737034.1701646,
+    "seen": 1795817411.4302921,
+    "ast_hash": "b58c60ad42fe2398b0c07f29a11517a7",
+    "semantic_hash": "b58c60ad42fe2398b0c07f29a11517a7"
+  },
+  "assets/img/hero-960.webp": {
+    "mtime": 1795737033.9747093,
+    "seen": 1795817411.4302921,
+    "ast_hash": "ce41a3d983a11a61cbed5c3cd1e77a6e",
+    "semantic_hash": "ce41a3d983a11a61cbed5c3cd1e77a6e"
+  },
+  "assets/img/instagram-perfil-720.webp": {
+    "mtime": 1795738967.6275907,
+    "seen": 1795817411.4302921,
+    "ast_hash": "67dc99a2b9b8c0670218b1b5358c9b60",
+    "semantic_hash": "67dc99a2b9b8c0670218b1b5358c9b60"
+  },
+  "assets/img/jornada-fundo-1280.webp": {
+    "mtime": 1795737035.1525118,
+    "seen": 1795817411.4302921,
+    "ast_hash": "30b714b120c4c3cf2fc8356cfcd3b713",
+    "semantic_hash": "30b714b120c4c3cf2fc8356cfcd3b713"
+  },
+  "assets/img/landing-page-1000.webp": {
+    "mtime": 1795737034.7171621,
+    "seen": 1795817411.4302921,
+    "ast_hash": "366e7d2e163271df671aaeace051d6c1",
+    "semantic_hash": "366e7d2e163271df671aaeace051d6c1"
+  },
+  "assets/img/passo-1-conversa-800.webp": {
+    "mtime": 1795737035.579125,
+    "seen": 1795817411.4302921,
+    "ast_hash": "b87eef74861ccf28bf4b87f4f3586b1c",
+    "semantic_hash": "b87eef74861ccf28bf4b87f4f3586b1c"
+  },
+  "assets/img/passo-2-briefing-480.webp": {
+    "mtime": 1795737035.6590238,
+    "seen": 1795817411.4302921,
+    "ast_hash": "ce698e40038f738a75ce2a540c61d305",
+    "semantic_hash": "ce698e40038f738a75ce2a540c61d305"
+  },
+  "assets/img/passo-3-criacao-480.webp": {
+    "mtime": 1795737035.8759847,
+    "seen": 1795817411.4302921,
+    "ast_hash": "97145c00e52fd8484099371b4fd11466",
+    "semantic_hash": "97145c00e52fd8484099371b4fd11466"
+  },
+  "assets/img/passo-4-entrega-480.webp": {
+    "mtime": 1795737036.0932846,
+    "seen": 1795817411.4302921,
+    "ast_hash": "df0e815e8679690a938169f83aa6b883",
+    "semantic_hash": "df0e815e8679690a938169f83aa6b883"
+  },
+  "assets/img/passo-4-entrega-800.webp": {
+    "mtime": 1795737036.2099435,
+    "seen": 1795817411.4302921,
+    "ast_hash": "04dd79bcaaf60f43f10c9bc4f49df992",
+    "semantic_hash": "04dd79bcaaf60f43f10c9bc4f49df992"
+  },
+  "assets/img/projetos/alt-labs-desktop-800.webp": {
+    "mtime": 1795737037.1146119,
+    "seen": 1795817411.4302921,
+    "ast_hash": "6aaf7c573c05c80fdc0edd97a436f5ef",
+    "semantic_hash": "6aaf7c573c05c80fdc0edd97a436f5ef"
+  },
+  "assets/img/projetos/alt-labs-mobile-390.webp": {
+    "mtime": 1795737037.3414662,
+    "seen": 1795817411.4302921,
+    "ast_hash": "30fc40860adb73258ec2266de1e949a1",
+    "semantic_hash": "30fc40860adb73258ec2266de1e949a1"
+  },
+  "assets/img/proximo-projeto-1400.webp": {
+    "mtime": 1795737036.4457958,
+    "seen": 1795817411.4302921,
+    "ast_hash": "8ce6e26d9be2af570d6a08cd5c617787",
+    "semantic_hash": "8ce6e26d9be2af570d6a08cd5c617787"
+  },
+  "assets/img/proximo-projeto-800.webp": {
+    "mtime": 1795737036.2910955,
+    "seen": 1795817411.4302921,
+    "ast_hash": "4bab72dabbd811f60d0781e38ecec328",
+    "semantic_hash": "4bab72dabbd811f60d0781e38ecec328"
+  },
+  "assets/img/site-ruim-1000.webp": {
+    "mtime": 1795737035.0272813,
+    "seen": 1795817411.4302921,
+    "ast_hash": "2490339e933ca4493fbd8ef6cccab54c",
+    "semantic_hash": "2490339e933ca4493fbd8ef6cccab54c"
+  },
+  "assets/img/site-ruim-600.webp": {
+    "mtime": 1795737034.8229039,
+    "seen": 1795817411.4302921,
+    "ast_hash": "0caf1a66a84f2c67d65fc3a0bfa2cd3c",
+    "semantic_hash": "0caf1a66a84f2c67d65fc3a0bfa2cd3c"
+  },
+  "assets/logo.png": {
+    "mtime": 1795611606.3889012,
+    "seen": 1795817411.4302921,
+    "ast_hash": "64efe19560d864da92a74b76647c46e6",
+    "semantic_hash": "64efe19560d864da92a74b76647c46e6"
+  },
+  "assets/og-image.jpg": {
+    "mtime": 1795737037.6395476,
+    "seen": 1795817411.4302921,
+    "ast_hash": "4876b0f9efdb8f70ea61137b64d9c026",
+    "semantic_hash": "4876b0f9efdb8f70ea61137b64d9c026"
+  },
+  "favicon-32.png": {
+    "mtime": 1795611850.0510342,
+    "seen": 1795817411.4302921,
+    "ast_hash": "2e327beaf76b8063d93dda90a6eef6c2",
+    "semantic_hash": "2e327beaf76b8063d93dda90a6eef6c2"
+  },
+  "icon-192.png": {
+    "mtime": 1795611850.034911,
+    "seen": 1795817411.4302921,
+    "ast_hash": "9d9adf9f80a4e2f8cbea58ff3f85f888",
+    "semantic_hash": "9d9adf9f80a4e2f8cbea58ff3f85f888"
+  },
+  "icon-512.png": {
+    "mtime": 1795611850.047122,
+    "seen": 1795817411.4302921,
+    "ast_hash": "a72abb3c11a3cafa326ef423af52313e",
+    "semantic_hash": "a72abb3c11a3cafa326ef423af52313e"
+  },
+  "assets/img/jornada-fundo-1900.webp": {
+    "mtime": 1795737035.3783774,
+    "seen": 1795817509.9870403,
+    "ast_hash": "2d782791a2b2eb889a6ee60a6b6d9a87",
+    "semantic_hash": "2d782791a2b2eb889a6ee60a6b6d9a87"
+  },
+  "assets/img/landing-page-600.webp": {
+    "mtime": 1795737034.489812,
+    "seen": 1795817509.9870403,
+    "ast_hash": "05204948fbfb72205f538380b8b76630",
+    "semantic_hash": "05204948fbfb72205f538380b8b76630"
+  },
+  "assets/img/passo-1-conversa-480.webp": {
+    "mtime": 1795737035.4564817,
+    "seen": 1795817509.9870403,
+    "ast_hash": "a6781217b05a83fc6b9a0d8831ac80fc",
+    "semantic_hash": "a6781217b05a83fc6b9a0d8831ac80fc"
+  },
+  "assets/img/passo-2-briefing-800.webp": {
+    "mtime": 1795737035.785141,
+    "seen": 1795817509.9870403,
+    "ast_hash": "08ddc98a79e54880e7837853ab99e84a",
+    "semantic_hash": "08ddc98a79e54880e7837853ab99e84a"
+  },
+  "assets/img/passo-3-criacao-800.webp": {
+    "mtime": 1795737036.0191867,
+    "seen": 1795817509.9870403,
+    "ast_hash": "fad3125ab442739d2e050241362d6dae",
+    "semantic_hash": "fad3125ab442739d2e050241362d6dae"
+  },
+  "assets/img/projetos/alt-labs-desktop-1400.webp": {
+    "mtime": 1795737037.2588377,
+    "seen": 1795817509.9870403,
+    "ast_hash": "6e3a29eaab02482a0e6be324baa666d7",
+    "semantic_hash": "6e3a29eaab02482a0e6be324baa666d7"
+  },
+  "assets/img/projetos/alt-labs-mobile-780.webp": {
+    "mtime": 1795737037.5316083,
+    "seen": 1795817509.9870403,
+    "ast_hash": "adca6d23043a66adb483cd5cd5f4a7d1",
+    "semantic_hash": "adca6d23043a66adb483cd5cd5f4a7d1"
+  }
+}

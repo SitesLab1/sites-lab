@@ -1,0 +1,296 @@
+{
+  "js/main.js": {
+    "mtime": 1795885803.3409631,
+    "seen": 1795885869.797343,
+    "ast_hash": "8cb1bb90bb2e6c47fd0e116f4e3e5aaa",
+    "semantic_hash": ""
+  },
+  "404.html": {
+    "mtime": 1795821085.230689,
+    "seen": 1795822929.055104,
+    "ast_hash": "a84a94633ba057099d09d85346c83613",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1795885857.7742052,
+    "seen": 1795885869.797343,
+    "ast_hash": "9ea5f34c9454a32cb4affa45eef4804a",
+    "semantic_hash": ""
+  },
+  "index.html": {
+    "mtime": 1795885791.123615,
+    "seen": 1795885869.797343,
+    "ast_hash": "2a6211d27e478a3c4f44bd93eaa1dd12",
+    "semantic_hash": ""
+  },
+  "robots.txt": {
+    "mtime": 1795702174.630811,
+    "seen": 1795817268.0505762,
+    "ast_hash": "913ad5ef11fa19e3f3dfe50106dcb36b",
+    "semantic_hash": "913ad5ef11fa19e3f3dfe50106dcb36b"
+  },
+  "assets/video/hero-loop.mp4": {
+    "mtime": 1795822275.096135,
+    "seen": 1795822929.055104,
+    "ast_hash": "ad1479cb815c0a29321f7d990899e925",
+    "semantic_hash": ""
+  },
+  "apple-touch-icon.png": {
+    "mtime": 1795611850.0504904,
+    "seen": 1795817411.4302921,
+    "ast_hash": "1680acac69bef831f2ff9b02c1b1b9f9",
+    "semantic_hash": "1680acac69bef831f2ff9b02c1b1b9f9"
+  },
+  "assets/icon.png": {
+    "mtime": 1795611850.0288992,
+    "seen": 1795817411.4302921,
+    "ast_hash": "a72abb3c11a3cafa326ef423af52313e",
+    "semantic_hash": "a72abb3c11a3cafa326ef423af52313e"
+  },
+  "assets/img/404-600.webp": {
+    "mtime": 1795737037.041751,
+    "seen": 1795817411.4302921,
+    "ast_hash": "6b9b76a19cea30a772d984cf7fc8035f",
+    "semantic_hash": "6b9b76a19cea30a772d984cf7fc8035f"
+  },
+  "assets/img/contato-1600.webp": {
+    "mtime": 1795737036.7744806,
+    "seen": 1795817411.4302921,
+    "ast_hash": "6f0ecea0dd8b6603cb3acd1852e58cf3",
+    "semantic_hash": "6f0ecea0dd8b6603cb3acd1852e58cf3"
+  },
+  "assets/img/contato-960.webp": {
+    "mtime": 1795737036.5621858,
+    "seen": 1795817411.4302921,
+    "ast_hash": "ad39f168a7d5822af0822b522fa89e6f",
+    "semantic_hash": "ad39f168a7d5822af0822b522fa89e6f"
+  },
+  "assets/img/em-breve-1000.webp": {
+    "mtime": 1795737036.9535363,
+    "seen": 1795817411.4302921,
+    "ast_hash": "a01e9f2a62e3376c555fea1e04360284",
+    "semantic_hash": "a01e9f2a62e3376c555fea1e04360284"
+  },
+  "assets/img/em-breve-600.webp": {
+    "mtime": 1795737036.8450406,
+    "seen": 1795817411.4302921,
+    "ast_hash": "1e0faba1865e33516c437948a11fa0db",
+    "semantic_hash": "1e0faba1865e33516c437948a11fa0db"
+  },
+  "assets/img/faixa-conecte-480.webp": {
+    "mtime": 1795737034.3217356,
+    "seen": 1795817411.4302921,
+    "ast_hash": "83ebaea2c5da02a5e12d251579e44d0e",
+    "semantic_hash": "83ebaea2c5da02a5e12d251579e44d0e"
+  },
+  "assets/img/faixa-cresca-480.webp": {
+    "mtime": 1795737034.3777978,
+    "seen": 1795817411.4302921,
+    "ast_hash": "ce4cb9b1980e3f5a72ec67c2354e5a45",
+    "semantic_hash": "ce4cb9b1980e3f5a72ec67c2354e5a45"
+  },
+  "assets/img/faixa-crie-480.webp": {
+    "mtime": 1795737034.2616813,
+    "seen": 1795817411.4302921,
+    "ast_hash": "2d523eb8c0bcf84290a851477305b3fb",
+    "semantic_hash": "2d523eb8c0bcf84290a851477305b3fb"
+  },
+  "assets/img/hero-1600.webp": {
+    "mtime": 1795822308.45134,
+    "seen": 1795822929.055104,
+    "ast_hash": "df4428a5f2cbcec0c3c7c56b138d0212",
+    "semantic_hash": ""
+  },
+  "assets/img/instagram-perfil-720.webp": {
+    "mtime": 1795885741.0933106,
+    "seen": 1795885869.797343,
+    "ast_hash": "80cf3f33bc1c2f803af36b84363706b4",
+    "semantic_hash": ""
+  },
+  "assets/img/jornada-fundo-1280.webp": {
+    "mtime": 1795737035.1525118,
+    "seen": 1795817411.4302921,
+    "ast_hash": "30b714b120c4c3cf2fc8356cfcd3b713",
+    "semantic_hash": "30b714b120c4c3cf2fc8356cfcd3b713"
+  },
+  "assets/img/landing-page-1000.webp": {
+    "mtime": 1795737034.7171621,
+    "seen": 1795817411.4302921,
+    "ast_hash": "366e7d2e163271df671aaeace051d6c1",
+    "semantic_hash": "366e7d2e163271df671aaeace051d6c1"
+  },
+  "assets/img/projetos/alt-labs-desktop-800.webp": {
+    "mtime": 1795737037.1146119,
+    "seen": 1795817411.4302921,
+    "ast_hash": "6aaf7c573c05c80fdc0edd97a436f5ef",
+    "semantic_hash": "6aaf7c573c05c80fdc0edd97a436f5ef"
+  },
+  "assets/img/projetos/alt-labs-mobile-390.webp": {
+    "mtime": 1795737037.3414662,
+    "seen": 1795817411.4302921,
+    "ast_hash": "30fc40860adb73258ec2266de1e949a1",
+    "semantic_hash": "30fc40860adb73258ec2266de1e949a1"
+  },
+  "assets/img/proximo-projeto-1400.webp": {
+    "mtime": 1795737036.4457958,
+    "seen": 1795817411.4302921,
+    "ast_hash": "8ce6e26d9be2af570d6a08cd5c617787",
+    "semantic_hash": "8ce6e26d9be2af570d6a08cd5c617787"
+  },
+  "assets/img/proximo-projeto-800.webp": {
+    "mtime": 1795737036.2910955,
+    "seen": 1795817411.4302921,
+    "ast_hash": "4bab72dabbd811f60d0781e38ecec328",
+    "semantic_hash": "4bab72dabbd811f60d0781e38ecec328"
+  },
+  "assets/img/site-ruim-1000.webp": {
+    "mtime": 1795737035.0272813,
+    "seen": 1795817411.4302921,
+    "ast_hash": "2490339e933ca4493fbd8ef6cccab54c",
+    "semantic_hash": "2490339e933ca4493fbd8ef6cccab54c"
+  },
+  "assets/img/site-ruim-600.webp": {
+    "mtime": 1795737034.8229039,
+    "seen": 1795817411.4302921,
+    "ast_hash": "0caf1a66a84f2c67d65fc3a0bfa2cd3c",
+    "semantic_hash": "0caf1a66a84f2c67d65fc3a0bfa2cd3c"
+  },
+  "assets/logo.png": {
+    "mtime": 1795611606.3889012,
+    "seen": 1795817411.4302921,
+    "ast_hash": "64efe19560d864da92a74b76647c46e6",
+    "semantic_hash": "64efe19560d864da92a74b76647c46e6"
+  },
+  "assets/og-image.jpg": {
+    "mtime": 1795737037.6395476,
+    "seen": 1795817411.4302921,
+    "ast_hash": "4876b0f9efdb8f70ea61137b64d9c026",
+    "semantic_hash": "4876b0f9efdb8f70ea61137b64d9c026"
+  },
+  "favicon-32.png": {
+    "mtime": 1795611850.0510342,
+    "seen": 1795817411.4302921,
+    "ast_hash": "2e327beaf76b8063d93dda90a6eef6c2",
+    "semantic_hash": "2e327beaf76b8063d93dda90a6eef6c2"
+  },
+  "icon-192.png": {
+    "mtime": 1795611850.034911,
+    "seen": 1795817411.4302921,
+    "ast_hash": "9d9adf9f80a4e2f8cbea58ff3f85f888",
+    "semantic_hash": "9d9adf9f80a4e2f8cbea58ff3f85f888"
+  },
+  "icon-512.png": {
+    "mtime": 1795611850.047122,
+    "seen": 1795817411.4302921,
+    "ast_hash": "a72abb3c11a3cafa326ef423af52313e",
+    "semantic_hash": "a72abb3c11a3cafa326ef423af52313e"
+  },
+  "assets/img/jornada-fundo-1900.webp": {
+    "mtime": 1795737035.3783774,
+    "seen": 1795817509.9870403,
+    "ast_hash": "2d782791a2b2eb889a6ee60a6b6d9a87",
+    "semantic_hash": "2d782791a2b2eb889a6ee60a6b6d9a87"
+  },
+  "assets/img/landing-page-600.webp": {
+    "mtime": 1795737034.489812,
+    "seen": 1795817509.9870403,
+    "ast_hash": "05204948fbfb72205f538380b8b76630",
+    "semantic_hash": "05204948fbfb72205f538380b8b76630"
+  },
+  "assets/img/projetos/alt-labs-desktop-1400.webp": {
+    "mtime": 1795737037.2588377,
+    "seen": 1795817509.9870403,
+    "ast_hash": "6e3a29eaab02482a0e6be324baa666d7",
+    "semantic_hash": "6e3a29eaab02482a0e6be324baa666d7"
+  },
+  "assets/img/projetos/alt-labs-mobile-780.webp": {
+    "mtime": 1795737037.5316083,
+    "seen": 1795817509.9870403,
+    "ast_hash": "adca6d23043a66adb483cd5cd5f4a7d1",
+    "semantic_hash": "adca6d23043a66adb483cd5cd5f4a7d1"
+  },
+  "assets/img/hero-mobile.webp": {
+    "mtime": 1795822283.649189,
+    "seen": 1795822929.055104,
+    "ast_hash": "7da395d6d7c96e278fc3fa408514d9c3",
+    "semantic_hash": ""
+  },
+  "assets/img/passos-miniatura.webp": {
+    "mtime": 1795822515.2675247,
+    "seen": 1795822929.055104,
+    "ast_hash": "a7039127d14f4bf12bbb6db3277bb65e",
+    "semantic_hash": ""
+  },
+  "assets/img/passos-poster.webp": {
+    "mtime": 1795821825.4375317,
+    "seen": 1795822929.055104,
+    "ast_hash": "792d27c02902e992fdceb061225d5c15",
+    "semantic_hash": ""
+  },
+  "assets/img/posts/post-1-480.webp": {
+    "mtime": 1795820448.797305,
+    "seen": 1795822929.055104,
+    "ast_hash": "d768b0d544c0e6662746debd35184a4f",
+    "semantic_hash": ""
+  },
+  "assets/img/posts/post-1-800.webp": {
+    "mtime": 1795820448.9173505,
+    "seen": 1795822929.055104,
+    "ast_hash": "aab03b1605dfb565bbee51648644b7ff",
+    "semantic_hash": ""
+  },
+  "assets/img/posts/post-2-480.webp": {
+    "mtime": 1795820448.9774938,
+    "seen": 1795822929.055104,
+    "ast_hash": "ea8844ffd65a08199b3fccfc6523f1ff",
+    "semantic_hash": ""
+  },
+  "assets/img/posts/post-2-800.webp": {
+    "mtime": 1795820449.082132,
+    "seen": 1795822929.055104,
+    "ast_hash": "fdfe8b053c074668265f086e666e3c40",
+    "semantic_hash": ""
+  },
+  "assets/img/posts/post-3-480.webp": {
+    "mtime": 1795820449.145478,
+    "seen": 1795822929.055104,
+    "ast_hash": "c7e8e279fceac130460f1447d3857000",
+    "semantic_hash": ""
+  },
+  "assets/img/posts/post-3-800.webp": {
+    "mtime": 1795820449.2587316,
+    "seen": 1795822929.055104,
+    "ast_hash": "b2afbf09dec39f7e0357af16b73ff6bb",
+    "semantic_hash": ""
+  },
+  "assets/img/posts/post-4-480.webp": {
+    "mtime": 1795820449.314816,
+    "seen": 1795822929.055104,
+    "ast_hash": "ad0d9f89db9687d2fc64a91f2b36772d",
+    "semantic_hash": ""
+  },
+  "assets/img/posts/post-4-800.webp": {
+    "mtime": 1795820449.4051425,
+    "seen": 1795822929.055104,
+    "ast_hash": "3310323a4ff832a755da2973f82fa590",
+    "semantic_hash": ""
+  },
+  "assets/video/hero-loop-mobile.mp4": {
+    "mtime": 1795822276.87296,
+    "seen": 1795822929.055104,
+    "ast_hash": "bc6dc550fa9c7b4a8bf8908e48a22ffb",
+    "semantic_hash": ""
+  },
+  "assets/video/passos-3d-mobile.mp4": {
+    "mtime": 1795822283.1038182,
+    "seen": 1795822929.055104,
+    "ast_hash": "e118a2c022f18c97b592873b71fbde17",
+    "semantic_hash": ""
+  },
+  "assets/video/passos-3d.mp4": {
+    "mtime": 1795822280.543727,
+    "seen": 1795822929.055104,
+    "ast_hash": "72151bb5e5968904d618a552a4e4c8bc",
+    "semantic_hash": ""
+  }
+}

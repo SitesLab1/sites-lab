@@ -37,7 +37,13 @@ const CONFIG = {
 
   // AVALIAÇÕES REAIS E AUTORIZADAS pelo cliente. Nunca invente. Quando receber uma pelo Instagram, copie aqui.
   // Exemplo: { nome: "Nome do cliente", negocio: "Nome do negócio", nota: 5, texto: "Texto do depoimento." },
-  avaliacoes: []
+  avaliacoes: [
+    {
+      nome: "Alt Labs", negocio: "@altlabs_design", nota: 5,
+      texto: "Profissionais de excelência, muito cuidadosos, talentosos e atenciosos super indico!",
+      imagem: "assets/img/avaliacao-alt-labs.webp"   // print da avaliação enviada pelo cliente (autorizou exibir)
+    }
+  ]
 };
 
 const root = document.documentElement;
@@ -104,9 +110,11 @@ function estrelas(n) {
   const itens = CONFIG.avaliacoes;
   const media = itens.reduce((t, a) => t + a.nota, 0) / itens.length;
   lista.innerHTML = itens.map(a =>
-    '<figure class="card review">' + estrelas(a.nota) +
-    "<blockquote>&ldquo;" + esc(a.texto) + "&rdquo;</blockquote>" +
-    "<figcaption><strong>" + esc(a.nome) + "</strong>" + (a.negocio ? "<br>" + esc(a.negocio) : "") + "</figcaption></figure>"
+    a.imagem
+      ? '<figure class="review review-print"><img src="' + esc(a.imagem) + '" width="800" height="567" loading="lazy" decoding="async" alt="Avaliação de ' + esc(a.nome) + ", nota " + a.nota + " de 5: " + esc(a.texto) + '"></figure>'
+      : '<figure class="card review">' + estrelas(a.nota) +
+        "<blockquote>&ldquo;" + esc(a.texto) + "&rdquo;</blockquote>" +
+        "<figcaption><strong>" + esc(a.nome) + "</strong>" + (a.negocio ? "<br>" + esc(a.negocio) : "") + "</figcaption></figure>"
   ).join("");
   lista.insertAdjacentHTML("beforebegin", '<p class="rating-summary"><strong>' + media.toFixed(1).replace(".", ",") + "</strong> de 5, com base em " + itens.length + (itens.length === 1 ? " avaliação" : " avaliações") + "</p>");
   lista.hidden = false;

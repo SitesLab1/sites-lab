@@ -477,6 +477,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .rating svg.off { color: var(--ink-3); }
 .rating-summary { color: var(--text-muted); margin-bottom: 16px; }
 .reviews-list { display: grid; gap: 16px; }
+.review-print { margin: 0; }
+.review-print img { display: block; width: 100%; height: auto; border-radius: 20px; }
 
 /* Formulário de avaliação */
 .rate { margin-top: 40px; }
