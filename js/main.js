@@ -15,9 +15,6 @@ const CONFIG = {
     sabado: { inicio: "14:30", fim: "21:00" }       // sábado (domingo: sem atendimento)
   },
 
-  // BLACK FRIDAY: fim da promoção (segunda-feira 30/11/2026, até 23:59, horário de Brasília).
-  promocaoAte: "2026-11-30T23:59:59-03:00",
-
   // PROJETOS JÁ FEITOS (só projetos reais de clientes, só fatos reais).
   // Para adicionar um projeto, copie um bloco inteiro { ... }, cole abaixo do último e troque os dados.
   // - imagemPc: print do computador (16:9). imagemCelular: print do celular (opcional).
@@ -309,14 +306,6 @@ if ("IntersectionObserver" in window && !reduceMotion) {
       : "O direct abriu. Copie o texto abaixo, cole na conversa e envie:\n" + mensagem, "ok");
     msg.style.whiteSpace = "pre-line";
   });
-})();
-
-/* ---------- Black Friday ----------
-   Os selos "Black Friday" e "Até segunda-feira" somem sozinhos depois da data abaixo.
-   Para prorrogar, mude CONFIG.promocaoAte. Para tirar de vez, apague os elementos .promo e .promo-until do index.html. */
-(function promocao() {
-  const fim = new Date(CONFIG.promocaoAte).getTime();
-  if (Date.now() > fim) document.querySelectorAll(".promo, .promo-until").forEach(el => el.remove());
 })();
 
 /* ---------- Palco dos passos (Como funciona) ----------

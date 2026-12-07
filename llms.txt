@@ -8,6 +8,7 @@
 - [Landing Page para dentistas](https://siteslab1.github.io/sites-lab/nichos/landing-page-para-dentistas/)
 - [Landing Page para restaurantes](https://siteslab1.github.io/sites-lab/nichos/landing-page-para-restaurantes/)
 - [Landing Page para salões de beleza](https://siteslab1.github.io/sites-lab/nichos/landing-page-para-saloes-de-beleza/)
+- [Política de Privacidade](https://siteslab1.github.io/sites-lab/privacidade/)
 
 ## Contato
 - Instagram: https://www.instagram.com/sites_lab01/

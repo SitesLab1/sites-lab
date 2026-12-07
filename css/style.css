@@ -342,11 +342,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .shortcut:hover { border-color: var(--line-strong); color: var(--text); transform: translateY(-2px); }
 .shortcut small { display: block; color: var(--text-muted); font-size: var(--fs-small); }
 .shortcut strong { font-family: var(--font-serif); font-weight: 400; font-size: 1.6rem; letter-spacing: -.01em; }
-/* Selo da Black Friday: um dos poucos lugares com azul sólido (acento 10%) */
-.promo { display: inline-block; padding: 3px 10px; border-radius: var(--radius-pill); background: var(--blue); color: #fff; font-size: var(--fs-label); font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
-.shortcut .promo { margin-bottom: 8px; }
-.promo-until { color: var(--text-muted); font-size: var(--fs-small); }.shortcut .promo-until { margin-top: 2px; }
-.plan .promo-until { margin: -4px 0 20px; }
 .shortcut .icon-ring { width: 40px; height: 40px; }
 .shortcut .icon-ring svg { width: 18px; height: 18px; }
 
