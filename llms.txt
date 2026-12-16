@@ -8,6 +8,9 @@
 - [Landing Page para dentistas](https://siteslab1.github.io/sites-lab/nichos/landing-page-para-dentistas/)
 - [Landing Page para restaurantes](https://siteslab1.github.io/sites-lab/nichos/landing-page-para-restaurantes/)
 - [Landing Page para salões de beleza](https://siteslab1.github.io/sites-lab/nichos/landing-page-para-saloes-de-beleza/)
+- [Landing Page para clínicas](https://siteslab1.github.io/sites-lab/nichos/landing-page-para-clinicas/)
+- [Landing Page para advogados](https://siteslab1.github.io/sites-lab/nichos/landing-page-para-advogados/)
+- [Landing Page para personal trainers](https://siteslab1.github.io/sites-lab/nichos/landing-page-para-personal-trainers/)
 - [Política de Privacidade](https://siteslab1.github.io/sites-lab/privacidade/)
 
 ## Contato
