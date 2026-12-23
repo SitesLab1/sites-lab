@@ -526,6 +526,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .plan h3 { font-size: var(--fs-card); font-weight: 500; margin: 18px 0 8px; }
 .price { margin: 0 0 24px; }
 .price small { display: block; color: var(--text-muted); font-size: var(--fs-small); }
+.price .price-from { color: var(--blue-soft); font-size: var(--fs-card); font-weight: 600; line-height: 1.2; margin: 18px 0 6px; } /* destaque: o valor é o mínimo, não o preço fechado */
 .price strong { color: var(--text); font-family: var(--font-serif); font-weight: 500; font-size: clamp(2.75rem, 5vw, 4rem); line-height: 1; letter-spacing: -.02em; }
 .plan.soon .price strong { font-size: var(--fs-card); color: var(--text-muted); }
 .checklist { display: grid; gap: 12px; margin-bottom: 28px; flex: 1; align-content: start; }
