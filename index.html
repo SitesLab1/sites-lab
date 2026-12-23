@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pt-BR" class="no-js sem-3d">
+<html lang="pt-BR" class="no-js">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -41,6 +41,7 @@
   <link rel="preload" href="assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/cenas.css">
 
   <!-- Dados estruturados para o Google (sem endereço: o negócio é 100% online) -->
   <script type="application/ld+json">
@@ -215,7 +216,7 @@
 <header class="site-header">
   <div class="container nav-wrap">
     <a class="brand" href="#inicio" aria-label="Sites Lab, voltar ao início">
-      <img src="assets/logo.png" alt="Sites Lab" width="372" height="236">
+      <img src="assets/logo.webp" alt="Sites Lab" width="372" height="236">
     </a>
     <nav class="nav" id="menu" aria-label="Principal">
       <ul class="nav-list">
@@ -236,13 +237,8 @@
 
 <!-- ===================== 1. INÍCIO ===================== -->
 <section class="hero" id="inicio" aria-labelledby="titulo-hero">
-  <!-- Vídeo 3D do hero (feito no HyperFrames). Toca em loop e pausa fora da tela; com "reduzir movimento" fica só a imagem. -->
-  <div class="hero-media" aria-hidden="true">
-    <video muted loop playsinline preload="none" poster="assets/img/hero-1600.webp" data-hero-video
-           data-src-large="assets/video/hero-loop.mp4" data-src-small="assets/video/hero-loop-mobile.mp4" data-poster-small="assets/img/hero-mobile.webp"></video>
-  </div>
-
   <div class="container">
+    <div class="hero-topo">
     <div class="hero-copy">
       <p class="eyebrow">Landing Pages sob medida</p>
       <h1 id="titulo-hero" data-split>Sua Landing Page, <em>pronta para</em> aumentar a clientela</h1>
@@ -258,7 +254,18 @@
         </a>
       </div>
       <p class="hero-note"><span class="dot" aria-hidden="true"></span>Atendimento 100% online, direto no Instagram</p>
-      <p class="hero-note hero-hours"><svg aria-hidden="true"><use href="#i-clock"/></svg><span><strong>Segunda a sexta:</strong> 16:00 às 21:00 · <strong>Sábado:</strong> 14:30 às 21:00 · Horário de Brasília</span></p>
+      <p class="hero-note hero-hours"><svg aria-hidden="true"><use href="#i-clock"/></svg><span><span class="inteiro"><strong>Segunda a sexta:</strong> 16:00 às 21:00</span> · <span class="inteiro"><strong>Sábado:</strong> 14:30 às 21:00</span> · <span class="inteiro">Horário de Brasília</span></span></p>
+    </div>
+
+    <!-- Topo: a imagem aparece na hora e o vídeo toca por cima dela ("Vídeo do topo" em js/main.js) -->
+    <div class="cena" data-cena>
+      <img class="cena-capa" src="assets/img/topo.webp" srcset="assets/img/topo-cel.webp 810w, assets/img/topo.webp 1350w" sizes="(max-width: 767px) 100vw, (max-width: 1023px) 680px, 1100px" alt="Notebook e celular em uma mesa mostrando um site feito sob medida. Imagem ilustrativa." width="1350" height="900" fetchpriority="high">
+      <video class="cena-video" width="1350" height="900" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1">
+        <source src="assets/video/topo-cel.mp4" type="video/mp4" media="(max-width: 767px)">
+        <source src="assets/video/topo.mp4" type="video/mp4">
+      </video>
+      <button class="cena-pausa" type="button" aria-pressed="false" aria-label="Pausar a animação"><i></i></button>
+    </div>
     </div>
 
     <nav class="hero-bottom" aria-label="Atalhos">
@@ -271,11 +278,11 @@
         <span class="icon-ring" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span>
       </a>
       <a class="mini" href="#landing-page">
-        <img src="assets/img/landing-page-600-128.webp" alt="" width="64" height="64" decoding="async">
+        <span class="mini-icone" aria-hidden="true"><svg><use href="#i-layers"/></svg></span>
         <span><span class="mini-num">02</span><span class="mini-title">O que é uma Landing Page</span></span>
       </a>
       <a class="mini" href="#como-funciona">
-        <img src="assets/img/passos-miniatura-128.webp" alt="" width="64" height="64" decoding="async">
+        <span class="mini-icone" aria-hidden="true"><svg><use href="#i-chat"/></svg></span>
         <span><span class="mini-num">03</span><span class="mini-title">Como funciona, passo a passo</span></span>
       </a>
     </nav>
@@ -287,20 +294,20 @@
   <div class="marquee-track" aria-hidden="true">
     <!-- O grupo aparece duas vezes para o deslize não ter emenda -->
     <div class="marquee-group">
-      <span class="marquee-word">Crie</span><img src="assets/img/faixa-crie-480-192.webp" alt="" width="96" height="96" loading="lazy" decoding="async">
-      <span class="marquee-word">Conecte</span><img src="assets/img/faixa-conecte-480-192.webp" alt="" width="96" height="96" loading="lazy" decoding="async">
-      <span class="marquee-word">Cresça</span><img src="assets/img/faixa-cresca-480-192.webp" alt="" width="96" height="96" loading="lazy" decoding="async">
-      <span class="marquee-word">Crie</span><img src="assets/img/faixa-crie-480-192.webp" alt="" width="96" height="96" loading="lazy" decoding="async">
-      <span class="marquee-word">Conecte</span><img src="assets/img/faixa-conecte-480-192.webp" alt="" width="96" height="96" loading="lazy" decoding="async">
-      <span class="marquee-word">Cresça</span><img src="assets/img/faixa-cresca-480-192.webp" alt="" width="96" height="96" loading="lazy" decoding="async">
+      <span class="marquee-word">Crie</span><img src="assets/img/faixa-crie.webp" alt="" width="175" height="240" loading="lazy" decoding="async">
+      <span class="marquee-word">Conecte</span><img src="assets/img/faixa-conecte.webp" alt="" width="280" height="165" loading="lazy" decoding="async">
+      <span class="marquee-word">Cresça</span><img src="assets/img/faixa-cresca.webp" alt="" width="200" height="240" loading="lazy" decoding="async">
+      <span class="marquee-word">Crie</span><img src="assets/img/faixa-crie.webp" alt="" width="175" height="240" loading="lazy" decoding="async">
+      <span class="marquee-word">Conecte</span><img src="assets/img/faixa-conecte.webp" alt="" width="280" height="165" loading="lazy" decoding="async">
+      <span class="marquee-word">Cresça</span><img src="assets/img/faixa-cresca.webp" alt="" width="200" height="240" loading="lazy" decoding="async">
     </div>
     <div class="marquee-group">
-      <span class="marquee-word">Crie</span><img src="assets/img/faixa-crie-480-192.webp" alt="" width="96" height="96" loading="lazy" decoding="async">
-      <span class="marquee-word">Conecte</span><img src="assets/img/faixa-conecte-480-192.webp" alt="" width="96" height="96" loading="lazy" decoding="async">
-      <span class="marquee-word">Cresça</span><img src="assets/img/faixa-cresca-480-192.webp" alt="" width="96" height="96" loading="lazy" decoding="async">
-      <span class="marquee-word">Crie</span><img src="assets/img/faixa-crie-480-192.webp" alt="" width="96" height="96" loading="lazy" decoding="async">
-      <span class="marquee-word">Conecte</span><img src="assets/img/faixa-conecte-480-192.webp" alt="" width="96" height="96" loading="lazy" decoding="async">
-      <span class="marquee-word">Cresça</span><img src="assets/img/faixa-cresca-480-192.webp" alt="" width="96" height="96" loading="lazy" decoding="async">
+      <span class="marquee-word">Crie</span><img src="assets/img/faixa-crie.webp" alt="" width="175" height="240" loading="lazy" decoding="async">
+      <span class="marquee-word">Conecte</span><img src="assets/img/faixa-conecte.webp" alt="" width="280" height="165" loading="lazy" decoding="async">
+      <span class="marquee-word">Cresça</span><img src="assets/img/faixa-cresca.webp" alt="" width="200" height="240" loading="lazy" decoding="async">
+      <span class="marquee-word">Crie</span><img src="assets/img/faixa-crie.webp" alt="" width="175" height="240" loading="lazy" decoding="async">
+      <span class="marquee-word">Conecte</span><img src="assets/img/faixa-conecte.webp" alt="" width="280" height="165" loading="lazy" decoding="async">
+      <span class="marquee-word">Cresça</span><img src="assets/img/faixa-cresca.webp" alt="" width="200" height="240" loading="lazy" decoding="async">
     </div>
   </div>
 </div>
@@ -328,7 +335,7 @@
       <div class="works-list" id="projetos-lista">
         <noscript><p class="muted">Cliente: ALT Labs, landing page de um laboratório de logos e identidades visuais. <a href="https://siteslab1.github.io/Alt-Labs-Site/">Ver o site da ALT Labs</a></p><p class="muted">Projeto autoral: Lambuza Açaí, site de uma açaíteria fictícia. <a href="https://siteslab1.github.io/lambuza-acai/">Ver o site da Lambuza Açaí</a></p></noscript>
       <article class="card next-card">
-        <img src="assets/img/proximo-projeto-800.webp" srcset="assets/img/proximo-projeto-800.webp 800w, assets/img/proximo-projeto-1400.webp 1400w" sizes="(max-width: 767px) 90vw, 45vw" alt="" width="1400" height="788" loading="lazy" decoding="async">
+        <img src="assets/img/proximo-800.webp" srcset="assets/img/proximo-800.webp 800w, assets/img/proximo-1400.webp 1400w" sizes="(max-width: 767px) 90vw, 800px" alt="Pessoa no sofá vendo no notebook o próprio site quase pronto, com o espaço da marca reservado. Imagem ilustrativa." width="1400" height="933" loading="lazy" decoding="async">
         <div class="next-body">
           <h4>O próximo pode ser o seu</h4>
           <p>O seu projeto recebe atenção total.</p>
@@ -414,7 +421,6 @@
       </article>
 
       <article class="card plan soon reveal">
-        <img src="assets/img/em-breve-600.webp" srcset="assets/img/em-breve-600.webp 600w, assets/img/em-breve-1000.webp 1000w" sizes="(max-width: 767px) 90vw, 40vw" alt="" width="1000" height="750" loading="lazy" decoding="async">
         <div><span class="tag clay">Em breve</span></div>
         <h3>Site com mais funcionalidades e integrações</h3>
         <p class="price"><small>valor</small><strong>Em breve</strong></p>
@@ -433,16 +439,16 @@
 </section>
 
 <!-- ===================== 2. O QUE É UMA LANDING PAGE ===================== -->
-<section class="chapter alt see-through grain" id="landing-page" aria-labelledby="titulo-lp">
+<section class="chapter claro" id="landing-page" aria-labelledby="titulo-lp">
   <div class="container">
     <h2 class="lp-title" id="titulo-lp" data-split><span class="small">O que é uma</span> Landing Page (Site Simples)?</h2>
 
     <div class="lp-grid">
       <figure class="lp-figure reveal" data-parallax>
-        <img class="float-img fade-edges" src="assets/img/landing-page-600.webp"
-             srcset="assets/img/landing-page-600.webp 600w, assets/img/landing-page-1000.webp 1000w"
+        <img class="float-img" src="assets/img/estudio-600.webp"
+             srcset="assets/img/estudio-600.webp 600w, assets/img/estudio-1000.webp 1000w"
              sizes="(max-width: 1023px) 460px, 40vw"
-             alt="Painel de vidro iluminado em azul mostrando várias páginas, como numa vitrine." width="1000" height="1250" loading="lazy" decoding="async">
+             alt="Mesa de um estúdio de arquitetura com um celular mostrando a página do estúdio. Imagem ilustrativa." width="1000" height="1250" loading="lazy" decoding="async">
         <figcaption>Uma vitrine que fica aberta 24 horas.</figcaption>
       </figure>
 
@@ -484,10 +490,10 @@
       <p class="eyebrow">Para quem já tem site</p>
       <h2 class="h2" id="titulo-seu-site" data-split>O seu site está te <em>custando</em> clientes</h2>
       <p class="lead">Um site que não funciona é pior do que parece: a pessoa chega, desiste em segundos e vai para o concorrente. Veja se algum desses sinais é familiar.</p>
-      <img class="ruim-img float-img fade-edges reveal" src="assets/img/site-ruim-600.webp"
-           srcset="assets/img/site-ruim-600.webp 600w, assets/img/site-ruim-1000.webp 1000w"
+      <div class="ruim-img reveal"><img class="float-img" src="assets/img/computador-velho-600.webp"
+           srcset="assets/img/computador-velho-600.webp 600w, assets/img/computador-velho-1000.webp 1000w"
            sizes="(max-width: 767px) 90vw, 420px"
-           alt="Página de vidro cinza, rachada e apagada, como um site abandonado." width="1000" height="1250" loading="lazy" decoding="async">
+           alt="Computador antigo e empoeirado com um site que diz Página em construção e não termina de carregar." width="1000" height="1250" loading="lazy" decoding="async"><span class="espera" aria-hidden="true"><i></i></span></div>
     </div>
 
     <div>
@@ -508,11 +514,6 @@
 
 <!-- ===================== 4. COMO FUNCIONA ===================== -->
 <section class="chapter journey" id="como-funciona" aria-labelledby="titulo-como">
-  <div class="journey-bg" aria-hidden="true">
-    <img src="assets/img/jornada-fundo-1280.webp"
-         srcset="assets/img/jornada-fundo-1280.webp 1280w, assets/img/jornada-fundo-1900.webp 1900w"
-         sizes="100vw" alt="" width="1900" height="818" loading="lazy" decoding="async">
-  </div>
   <div class="container">
     <div class="section-head center">
       <p class="eyebrow">Como funciona</p>
@@ -521,10 +522,27 @@
     </div>
 
     <div class="journey-layout">
-    <!-- Palco 3D: acompanha a rolagem e toca o capítulo do passo que está na tela (js/main.js, "Palco dos passos") -->
-    <figure class="journey-stage" aria-hidden="true">
-      <video muted playsinline preload="none" poster="assets/img/passos-poster.webp" data-steps-video
-             data-src-large="assets/video/passos-3d.mp4" data-src-small="assets/video/passos-3d-mobile.mp4"></video>
+    <!-- Celular dos passos: a tela muda conforme o passo que está no meio da página (js/main.js, "Celular dos passos") -->
+    <figure class="journey-stage" aria-hidden="true" data-passo="0">
+      <div class="fone"><div class="fone-tela">
+        <div class="tela tela-conversa">
+          <p class="tela-topo"><img src="favicon-32.png" alt="" width="32" height="32">sites_lab01</p>
+          <p class="fala minha">Oi! Quero um site para o meu negócio.</p>
+          <p class="fala">Oi! Conta pra gente o que você faz.</p>
+          <p class="fala minha">Tenho fotos e uma logo, serve?</p>
+          <p class="fala">Serve sim. A gente organiza o resto com você.</p>
+        </div>
+        <div class="tela tela-lista">
+          <p class="tela-titulo">O que a gente precisa</p>
+          <p class="item"><svg><use href="#i-check"/></svg>Textos</p>
+          <p class="item"><svg><use href="#i-check"/></svg>Logo</p>
+          <p class="item"><svg><use href="#i-check"/></svg>Cores</p>
+          <p class="item"><svg><use href="#i-check"/></svg>Fotos do trabalho</p>
+          <p class="item"><svg><use href="#i-check"/></svg>Objetivo da página</p>
+        </div>
+        <div class="tela tela-site"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div><img class="moldura" src="assets/img/moldura-celular.webp" alt="" width="440" height="879" loading="lazy" decoding="async"></div>
+      <p class="no-ar"><svg><use href="#i-check"/></svg>Site no ar</p>
     </figure>
     <ol class="steps">
       <li class="step reveal">
@@ -536,7 +554,7 @@
       <li class="step reveal">
         <span class="icon-ring step-marker" aria-hidden="true"><svg><use href="#i-clipboard"/></svg></span>
         <span class="step-num">Passo 02</span>
-        <h3>Briefing</h3>
+        <h3>Informações</h3>
         <p>Reunimos textos, logo, cores e o objetivo da página.</p>
       </li>
       <li class="step reveal">
@@ -638,9 +656,6 @@
 
 <!-- ===================== 8. REDES SOCIAIS (âncora #contato) ===================== -->
 <section class="chapter social" id="contato" aria-labelledby="titulo-contato">
-  <div class="cta-bg" aria-hidden="true">
-    <img src="assets/img/contato-960.webp" srcset="assets/img/contato-960.webp 960w, assets/img/contato-1600.webp 1600w" sizes="100vw" alt="" width="1600" height="900" loading="lazy" decoding="async">
-  </div>
   <div class="container social-grid">
     <div class="social-text">
       <p class="eyebrow">Redes sociais</p>
@@ -654,12 +669,9 @@
       </div>
     </div>
 
-    <!-- Print do perfil do Instagram dentro de uma moldura (troque o arquivo quando o perfil mudar) -->
-    <figure class="social-frame reveal" data-parallax>
-      <div class="browser">
-        <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>instagram.com/sites_lab01</span></div>
-        <img src="assets/img/instagram-perfil-720.webp" alt="Perfil @sites_lab01 no Instagram: Sites Lab, sites que transformam visitas em clientes." width="1034" height="384" loading="lazy" decoding="async">
-      </div>
+    <!-- Foto montada (sem número de seguidores, para não ficar desatualizada) -->
+    <figure class="social-frame reveal">
+      <img src="assets/img/redes-800.webp" srcset="assets/img/redes-800.webp 800w, assets/img/redes-1536.webp 1536w" sizes="(max-width: 1023px) 150vw, 1100px" alt="Mão segurando um celular com o perfil @sites_lab01 da Sites Lab." width="1536" height="1024" loading="lazy" decoding="async">
     </figure>
 
     <!-- Posts do Instagram da Sites Lab (arte criada pelo designer). Troque as imagens em assets/img/posts/. -->
@@ -692,7 +704,7 @@
   <div class="container">
     <div class="footer-cols">
       <div class="footer-brand">
-        <a class="brand" href="#inicio" aria-label="Sites Lab, voltar ao início"><img src="assets/logo.png" alt="Sites Lab" width="372" height="236" loading="lazy"></a>
+        <a class="brand" href="#inicio" aria-label="Sites Lab, voltar ao início"><img src="assets/logo.webp" alt="Sites Lab" width="372" height="236" loading="lazy"></a>
         <p>Landing Pages sob medida, com atendimento direto no Instagram.</p>
       </div>
       <nav class="footer-col" aria-label="Rodapé">
@@ -705,12 +717,6 @@
           <li><a href="#sobre">Sobre</a></li>
           <li><a href="#duvidas">Dúvidas</a></li>
           <li><a href="nichos/">Para o seu negócio</a></li>
-          <li><a href="nichos/landing-page-para-dentistas/">Landing Page para dentistas</a></li>
-          <li><a href="nichos/landing-page-para-clinicas/">Landing Page para clínicas</a></li>
-          <li><a href="nichos/landing-page-para-advogados/">Landing Page para advogados</a></li>
-          <li><a href="nichos/landing-page-para-restaurantes/">Landing Page para restaurantes</a></li>
-          <li><a href="nichos/landing-page-para-saloes-de-beleza/">Landing Page para salões de beleza</a></li>
-          <li><a href="nichos/landing-page-para-personal-trainers/">Landing Page para personal trainers</a></li>
         </ul>
       </nav>
       <div class="footer-col">

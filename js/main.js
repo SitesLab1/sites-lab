@@ -80,21 +80,21 @@ function esc(t) {
 (function portfolio() {
   const lista = document.getElementById("projetos-lista");
   if (!lista) return;
-  const cartao = p => {
+  const cartao = (p, n) => {
     const pc = esc(p.imagemPc);
     const cel = p.imagemCelular ? esc(p.imagemCelular) : "";
     const link = p.link && /^https:\/\//i.test(p.link) ? esc(p.link) : "";
     return (
-      '<article class="project" data-tipo="' + (p.demo ? "autoral" : "cliente") + '">' +
+      '<article class="project' + (n === 0 ? " destaque" : "") + '" data-tipo="' + (p.demo ? "autoral" : "cliente") + '">' +
         '<div class="project-media">' +
           '<div class="browser">' +
             '<div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>' + esc(p.endereco || "") + "</span></div>" +
             '<div class="browser-view"' + (p.imagemPagina ? ' data-pagina="' + esc(p.imagemPagina) + '"' : "") + ">" +
-              '<img src="' + pc + '-800.webp" srcset="' + pc + "-800.webp 800w, " + pc + '-1400.webp 1400w" sizes="(max-width: 1023px) 80vw, 480px" ' +
+              '<img src="' + pc + '-800.webp" srcset="' + pc + "-800.webp 800w, " + pc + '-1400.webp 1400w" sizes="(max-width: 767px) 62vw, (max-width: 1023px) 80vw, 590px" ' +
                 'alt="Página inicial do site ' + esc(p.nome) + ' no computador" width="1400" height="788" loading="lazy" decoding="async">' +
             "</div>" +
           "</div>" +
-          (cel ? '<div class="phone"><img src="' + cel + '-390.webp" srcset="' + cel + "-390.webp 390w, " + cel + '-780.webp 780w" sizes="(max-width: 767px) 24vw, 130px" ' +
+          (cel ? '<div class="phone"><img src="' + cel + '-390.webp" srcset="' + cel + "-390.webp 390w, " + cel + '-780.webp 780w" sizes="(max-width: 767px) 21vw, 136px" ' +
             'alt="Página inicial do site ' + esc(p.nome) + ' no celular" width="780" height="1688" loading="lazy" decoding="async"></div>' : "") +
         "</div>" +
         '<div class="project-info">' +
@@ -113,7 +113,7 @@ function esc(t) {
   // Filtro: Todos, Clientes, Projetos autorais
   const filtro = document.getElementById("portfolio-filtro");
   const aviso = document.getElementById("portfolio-aviso");
-  const ajustar = () => lista.classList.toggle("impar", cartoes.filter(c => !c.hidden).length % 2 === 1);
+  const ajustar = () => lista.classList.toggle("impar", cartoes.filter(c => !c.hidden && !c.classList.contains("destaque")).length % 2 === 1); // o destaque ocupa a linha inteira
   ajustar();
   if (filtro) {
     filtro.hidden = false;
@@ -371,104 +371,56 @@ if ("IntersectionObserver" in window && !reduceMotion) {
   });
 })();
 
-/* ---------- Palco dos passos (Como funciona) ----------
-   O vídeo tem 16 s, 4 capítulos de 4 s (conversa, briefing, criação, entrega).
-   Quando um passo fica no meio da tela, o vídeo toca o capítulo dele e para no fim.
-   Com "reduzir movimento" o vídeo não toca: aparece só a imagem parada. */
-(function palcoDosPassos() {
-  const v = document.querySelector("[data-steps-video]");
+/* ---------- Celular dos passos (Como funciona) ----------
+   O passo cujo centro está mais perto do meio da tela fica ativo e o celular mostra a tela dele (css/cenas.css).
+   Funciona igual ao descer e ao subir a página. */
+(function celularDosPassos() {
+  const palco = document.querySelector(".journey-stage");
   const passos = [...document.querySelectorAll(".steps .step")];
-  if (!v || !passos.length) return;
-  const CAP = 4; // segundos por capítulo
-  let atual = -1, fim = 0, rodando = false;
-
-  const marcar = i => passos.forEach((p, k) => p.classList.toggle("active", k === i));
-  marcar(0);
-
-  function vigiar() {
-    if (v.currentTime >= fim - 0.06) { v.pause(); rodando = false; return; }
-    requestAnimationFrame(vigiar);
-  }
-  function tocar(i) {
-    if (i === atual) return;
-    atual = i; marcar(i);
-    if (reduceMotion || !v.src) return;
-    const inicio = i * CAP; fim = inicio + CAP;
-    // seguindo a ordem, o capítulo começa onde o anterior terminou: só pula se vier de outro lugar
-    if (Math.abs(v.currentTime - inicio) > 0.25) v.currentTime = inicio;
-    v.play().then(() => { if (!rodando) { rodando = true; requestAnimationFrame(vigiar); } }).catch(() => {});
-  }
-
-  if (!("IntersectionObserver" in window)) return;
-  let carregado = false;
-  new IntersectionObserver((entradas, obs) => {
-    if (entradas.some(e => e.isIntersecting) && !carregado) {
-      carregado = true;
-      if (!reduceMotion && !(navigator.connection || {}).saveData) {
-        v.src = window.innerWidth < 768 ? v.dataset.srcSmall : v.dataset.srcLarge;
-        v.load();
-      }
-      obs.disconnect();
-    }
-  }, { rootMargin: "600px 0px" }).observe(v);
-
-  // Escolhe o passo cujo centro está mais perto do meio da tela. Funciona igual ao descer e ao subir
-  // (antes, subindo rápido, o navegador avisava vários passos de uma vez e o vídeo pulava o do meio).
-  const palco = document.querySelector(".journey-layout");
+  if (!palco || !passos.length) return;
   let pedido = false;
   function escolher() {
     pedido = false;
-    if (!palco) return;
-    const r = palco.getBoundingClientRect();
-    if (r.bottom < 0 || r.top > window.innerHeight) return; // seção fora da tela
-    const meio = window.innerHeight / 2;
+    const r = palco.parentElement.getBoundingClientRect();
+    if (r.bottom < 0 || r.top > window.innerHeight) return;
+    // no celular o aparelho cobre a parte de cima, então o "meio" é o da área que sobra
+    const topo = window.innerWidth < 1024 ? palco.getBoundingClientRect().bottom : 0;
+    const meio = (Math.max(0, topo) + window.innerHeight) / 2;
     let melhor = 0, menor = Infinity;
     passos.forEach((p, k) => {
       const b = p.getBoundingClientRect();
       const d = Math.abs(b.top + b.height / 2 - meio);
       if (d < menor) { menor = d; melhor = k; }
     });
-    tocar(melhor);
+    palco.dataset.passo = melhor;
+    passos.forEach((p, k) => p.classList.toggle("active", k === melhor));
   }
   const pedir = () => { if (!pedido) { pedido = true; requestAnimationFrame(escolher); } };
   window.addEventListener("scroll", pedir, { passive: true });
   window.addEventListener("resize", pedir, { passive: true });
+  passos[0].classList.add("active");
   pedir();
 })();
 
-/* ---------- Vídeo 3D do hero ----------
-   O site não usa mais a cena three.js ao vivo: o vídeo é o elemento 3D do hero.
-   A página já nasce com a classe "sem-3d", que mostra o vídeo.
-   Com "reduzir movimento" ou economia de dados fica só a imagem parada (capa do vídeo);
-   nos outros casos o vídeo toca em loop e pausa quando sai da tela. */
-function iniciarReservaHero() {
-  const v = document.querySelector("[data-hero-video]");
-  if (!v || v.dataset.iniciado) return;
-  v.dataset.iniciado = "1";
-  const celular = window.innerWidth < 768; // no celular: versão vertical (4:5), com capa própria
-  if (celular && v.dataset.posterSmall) v.poster = v.dataset.posterSmall;
-  const conn = navigator.connection || {};
-  if (reduceMotion || conn.saveData) return;
-  v.src = celular ? v.dataset.srcSmall : v.dataset.srcLarge;
-  if (!("IntersectionObserver" in window)) { v.play().catch(() => {}); return; }
-  new IntersectionObserver(entries => {
-    entries.forEach(e => {
-      if (e.isIntersecting) v.play().catch(() => { /* o navegador pode bloquear; a capa continua */ });
-      else v.pause();
-    });
-  }).observe(v);
-}
-function semCena() {
-  root.classList.add("sem-3d");
-  const cena = document.getElementById("scene");
-  if (cena) cena.remove();
-  iniciarReservaHero();
-}
-window.addEventListener("sem-3d", semCena);
-if (root.classList.contains("sem-3d")) semCena();
-window.addEventListener("load", () => {
-  setTimeout(() => {
-    const cena = document.getElementById("scene");
-    if (cena && !cena.dataset.ok) semCena();
-  }, 4000);
-});
+/* ---------- Vídeo do topo ----------
+   Só toca quando está na tela. Com movimento reduzido no aparelho, fica a imagem parada. */
+(function videoDoTopo() {
+  const cena = document.querySelector("[data-cena]");
+  if (!cena) return;
+  const video = cena.querySelector("video"), botao = cena.querySelector(".cena-pausa");
+  if (reduceMotion) { botao.hidden = true; return; }
+  let pausado = false, visivel = true;
+  const ajustar = () => {
+    if (pausado || !visivel) video.pause();
+    else { const p = video.play(); if (p) p.catch(() => {}); }
+  };
+  botao.addEventListener("click", () => {
+    pausado = !pausado;
+    botao.setAttribute("aria-pressed", String(pausado));
+    ajustar();
+  });
+  if ("IntersectionObserver" in window) new IntersectionObserver(es => {
+    visivel = es[es.length - 1].isIntersecting; ajustar();
+  }).observe(cena);
+  ajustar();
+})();
