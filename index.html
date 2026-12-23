@@ -220,7 +220,7 @@
     <nav class="nav" id="menu" aria-label="Principal">
       <ul class="nav-list">
         <li><a href="#inicio">Início</a></li>
-        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#projetos">Portfólio</a></li>
         <li><a href="#servicos">Serviços</a></li>
         <li><a href="#landing-page">Landing Page</a></li>
         <li><a href="#como-funciona">Como funciona</a></li>
@@ -309,22 +309,24 @@
 <section class="chapter dim" id="projetos" aria-labelledby="titulo-projetos">
   <div class="container">
     <div class="section-head">
-      <p class="eyebrow">Projetos</p>
+      <p class="eyebrow">Portfólio</p>
       <h2 class="h2" id="titulo-projetos" data-split><span class="small">O que já saiu</span> do laboratório</h2>
     </div>
 
-    <!-- ÁREA ESCURA "PROJETOS JÁ FEITOS".
-         Os cartões são montados pelo js/main.js a partir de CONFIG.projetos.
-         Para adicionar um projeto novo, inclua um bloco em CONFIG.projetos (veja o README). -->
+    <!-- PORTFÓLIO: os cartões são montados pelo js/main.js a partir de CONFIG.projetos.
+         Projeto de cliente: bloco normal. Projeto autoral (marca fictícia): bloco com demo: true. -->
     <div class="works reveal">
       <div class="works-head">
-        <h3>Projetos já feitos</h3>
-        <span class="tag blue" id="projetos-total">Projetos reais de clientes</span>
+        <p class="works-intro">Sites feitos para clientes e projetos autorais, com marcas que a gente inventou para mostrar o que dá para fazer.</p>
+        <div class="filtro" id="portfolio-filtro" role="group" aria-label="Filtrar o portfólio" hidden>
+          <button type="button" data-filtro="todos" aria-pressed="true">Todos</button>
+          <button type="button" data-filtro="cliente" aria-pressed="false">Clientes</button>
+          <button type="button" data-filtro="autoral" aria-pressed="false">Projetos autorais</button>
+        </div>
       </div>
+      <p class="sr-only" id="portfolio-aviso" role="status" aria-live="polite"></p>
       <div class="works-list" id="projetos-lista">
-        <noscript><p class="muted">Projeto: ALT Labs, landing page de um laboratório de logos e identidades visuais. <a href="https://siteslab1.github.io/Alt-Labs-Site/">Ver site de clientes como referência</a></p></noscript>
-      </div>
-
+        <noscript><p class="muted">Cliente: ALT Labs, landing page de um laboratório de logos e identidades visuais. <a href="https://siteslab1.github.io/Alt-Labs-Site/">Ver o site da ALT Labs</a></p><p class="muted">Projeto autoral: Lambuza Açaí, site de uma açaíteria fictícia. <a href="https://siteslab1.github.io/lambuza-acai/">Ver o site da Lambuza Açaí</a></p></noscript>
       <article class="card next-card">
         <img src="assets/img/proximo-projeto-800.webp" srcset="assets/img/proximo-projeto-800.webp 800w, assets/img/proximo-projeto-1400.webp 1400w" sizes="(max-width: 767px) 90vw, 45vw" alt="" width="1400" height="788" loading="lazy" decoding="async">
         <div class="next-body">
@@ -332,6 +334,7 @@
           <p>O seu projeto recebe atenção total.</p>
         </div>
       </article>
+      </div>
     </div>
 
     <div class="reviews">
@@ -695,7 +698,7 @@
       <nav class="footer-col" aria-label="Rodapé">
         <h3>Navegue</h3>
         <ul>
-          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#projetos">Portfólio</a></li>
           <li><a href="#servicos">Serviços</a></li>
           <li><a href="#landing-page">O que é uma Landing Page</a></li>
           <li><a href="#como-funciona">Como funciona</a></li>

@@ -16,6 +16,7 @@ const CONFIG = {
   },
 
   // PROJETOS JÁ FEITOS (só projetos reais de clientes, só fatos reais).
+  // Site de marca inventada: pôr demo: true. Ele vai para a área "Sites de demonstração", nunca para a de clientes.
   // Para adicionar um projeto, copie um bloco inteiro { ... }, cole abaixo do último e troque os dados.
   // - imagemPc: print do computador (16:9). imagemCelular: print do celular (opcional).
   // - fatos: frases curtas sobre o que a página tem de verdade.
@@ -28,7 +29,20 @@ const CONFIG = {
       endereco: "siteslab1.github.io/Alt-Labs-Site",
       link: "https://siteslab1.github.io/Alt-Labs-Site/",
       imagemPc: "assets/img/projetos/alt-labs-desktop",      // sem o "-800.webp" do final
+      imagemPagina: "assets/img/projetos/alt-labs-pagina.webp",      // página inteira, aparece com o mouse em cima (opcional)
       imagemCelular: "assets/img/projetos/alt-labs-mobile"   // sem o "-390.webp" do final
+    },
+    {
+      demo: true,
+      nome: "Lambuza Açaí",
+      tipo: "Açaíteria fictícia",
+      descricao: "Dá para montar o copo, ver o preço mudar na hora e escolher por tamanho ou por quilo. É uma demonstração: nenhum pedido é enviado.",
+      fatos: ["Vídeo no topo", "Monte seu açaí com preço na hora", "Venda por tamanho ou por quilo", "Animações na rolagem"],
+      endereco: "siteslab1.github.io/lambuza-acai",
+      link: "https://siteslab1.github.io/lambuza-acai/",
+      imagemPc: "assets/img/projetos/lambuza-acai-desktop",
+      imagemPagina: "assets/img/projetos/lambuza-acai-pagina.webp",
+      imagemCelular: "assets/img/projetos/lambuza-acai-mobile"
     }
   ],
 
@@ -62,36 +76,85 @@ function esc(t) {
   return String(t).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 }
 
-/* ---------- Projetos já feitos (montados a partir de CONFIG.projetos) ---------- */
-(function projetos() {
+/* ---------- Portfólio (montado a partir de CONFIG.projetos) ---------- */
+(function portfolio() {
   const lista = document.getElementById("projetos-lista");
-  if (!lista || !CONFIG.projetos.length) return;
-  lista.innerHTML = CONFIG.projetos.map(p => {
+  if (!lista) return;
+  const cartao = p => {
     const pc = esc(p.imagemPc);
     const cel = p.imagemCelular ? esc(p.imagemCelular) : "";
-    const fatos = (p.fatos || []).map(f => '<span class="tag">' + esc(f) + "</span>").join("");
+    const link = p.link && /^https:\/\//i.test(p.link) ? esc(p.link) : "";
     return (
-      '<article class="project">' +
+      '<article class="project" data-tipo="' + (p.demo ? "autoral" : "cliente") + '">' +
         '<div class="project-media">' +
           '<div class="browser">' +
             '<div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>' + esc(p.endereco || "") + "</span></div>" +
-            '<img src="' + pc + '-800.webp" srcset="' + pc + "-800.webp 800w, " + pc + '-1400.webp 1400w" sizes="(max-width: 1023px) 90vw, 55vw" ' +
-              'alt="Página inicial do site ' + esc(p.nome) + ' no computador" width="1400" height="788" loading="lazy" decoding="async">' +
+            '<div class="browser-view"' + (p.imagemPagina ? ' data-pagina="' + esc(p.imagemPagina) + '"' : "") + ">" +
+              '<img src="' + pc + '-800.webp" srcset="' + pc + "-800.webp 800w, " + pc + '-1400.webp 1400w" sizes="(max-width: 1023px) 80vw, 480px" ' +
+                'alt="Página inicial do site ' + esc(p.nome) + ' no computador" width="1400" height="788" loading="lazy" decoding="async">' +
+            "</div>" +
           "</div>" +
-          (cel ? '<div class="phone"><img src="' + cel + '-390.webp" srcset="' + cel + "-390.webp 390w, " + cel + '-780.webp 780w" sizes="(max-width: 767px) 28vw, 180px" ' +
+          (cel ? '<div class="phone"><img src="' + cel + '-390.webp" srcset="' + cel + "-390.webp 390w, " + cel + '-780.webp 780w" sizes="(max-width: 767px) 24vw, 130px" ' +
             'alt="Página inicial do site ' + esc(p.nome) + ' no celular" width="780" height="1688" loading="lazy" decoding="async"></div>' : "") +
         "</div>" +
         '<div class="project-info">' +
-          '<span class="tag blue">Landing Page</span>' +
-          "<h4>" + esc(p.nome) + "</h4>" +
+          '<span class="selo ' + (p.demo ? "selo-autoral" : "selo-cliente") + '">' + (p.demo ? "Projeto autoral, marca fictícia" : "Cliente") + "</span>" +
+          "<h3>" + esc(p.nome) + "</h3>" +
           '<p><strong>' + esc(p.tipo) + ".</strong> " + esc(p.descricao) + "</p>" +
-          (fatos ? '<div class="project-facts" aria-label="O que a página tem">' + fatos + "</div>" : "") +
-          (p.link && /^https:\/\//i.test(p.link) ? '<a class="btn btn-secondary" href="' + esc(p.link) + '" target="_blank" rel="noopener noreferrer">' +
-            '<span class="btn-label">Ver site de clientes como referência</span><span class="btn-icon"><svg class="up" aria-hidden="true"><use href="#i-external"/></svg></span></a>' : "") +
+          (link ? '<a class="btn btn-secondary" href="' + link + '" target="_blank" rel="noopener noreferrer" aria-label="Ver o site da ' + esc(p.nome) + ' (abre em outra aba)">' +
+            '<span class="btn-label">Ver o site</span><span class="btn-icon"><svg class="up" aria-hidden="true"><use href="#i-external"/></svg></span></a>' : "") +
         "</div>" +
       "</article>"
     );
-  }).join("");
+  };
+  lista.insertAdjacentHTML("afterbegin", CONFIG.projetos.map(cartao).join(""));
+  const cartoes = [...lista.querySelectorAll(".project")];
+
+  // Filtro: Todos, Clientes, Projetos autorais
+  const filtro = document.getElementById("portfolio-filtro");
+  const aviso = document.getElementById("portfolio-aviso");
+  const ajustar = () => lista.classList.toggle("impar", cartoes.filter(c => !c.hidden).length % 2 === 1);
+  ajustar();
+  if (filtro) {
+    filtro.hidden = false;
+    filtro.addEventListener("click", e => {
+      const botao = e.target.closest("button");
+      if (!botao || botao.getAttribute("aria-pressed") === "true") return;
+      filtro.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(b === botao)));
+      const tipo = botao.dataset.filtro;
+      cartoes.forEach(c => (c.hidden = tipo !== "todos" && c.dataset.tipo !== tipo));
+      ajustar();
+      const n = cartoes.filter(c => !c.hidden).length;
+      if (aviso) aviso.textContent = n + (n === 1 ? " projeto na tela" : " projetos na tela");
+      if (!reduceMotion) [...lista.children].filter(c => !c.hidden).forEach((c, i) => c.animate(
+        [{ opacity: 0, transform: "translateY(10px)" }, { opacity: 1, transform: "none" }],
+        { duration: 260, delay: i * 50, easing: "cubic-bezier(.23,1,.32,1)", fill: "backwards" }));
+    });
+  }
+
+  // Com o mouse em cima, a página inteira do projeto desce dentro da tela (a imagem só baixa nessa hora)
+  if (!reduceMotion && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+    cartoes.forEach(c => {
+      const tela = c.querySelector("[data-pagina]");
+      if (!tela) return;
+      let img;
+      c.addEventListener("pointerenter", () => {
+        if (!img) {
+          img = new Image();
+          img.alt = ""; img.className = "pagina"; img.decoding = "async";
+          img.addEventListener("load", () => { tela.append(img); void img.offsetHeight; if (c.matches(":hover")) descer(); });
+          img.src = tela.dataset.pagina;
+        } else descer();
+      });
+      c.addEventListener("pointerleave", () => { if (img) { img.style.transitionDuration = ".7s"; img.style.transform = "none"; } });
+      function descer() {
+        const sobra = img.offsetHeight - tela.offsetHeight;
+        if (sobra <= 0) return;
+        img.style.transitionDuration = Math.min(9, sobra / 170) + "s";
+        img.style.transform = "translateY(-" + sobra + "px)";
+      }
+    });
+  }
 })();
 
 /* ---------- Depoimentos (só aparecem quando houver avaliações reais) ---------- */
