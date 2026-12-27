@@ -34,6 +34,42 @@ const CONFIG = {
     },
     {
       demo: true,
+      nome: "Dark Cave",
+      tipo: "Estúdio de tatuagem fictício",
+      descricao: "A pessoa anda por dentro de uma caverna com as tatuagens na parede, conhece cada tatuador e monta o pedido. É uma demonstração: nenhum pedido é enviado.",
+      fatos: ["Vídeo no topo", "Galeria em caverna 3D", "Página de cada tatuador", "Pedido guiado"],
+      endereco: "siteslab1.github.io/dark-cave",
+      link: "https://siteslab1.github.io/dark-cave/",
+      imagemPc: "assets/img/projetos/dark-cave-desktop",
+      imagemPagina: "assets/img/projetos/dark-cave-pagina.webp",
+      imagemCelular: "assets/img/projetos/dark-cave-mobile"
+    },
+    {
+      demo: true,
+      nome: "Aurora Odontologia",
+      tipo: "Clínica odontológica fictícia",
+      descricao: "Dá para tocar no dente que incomoda, ver por que ele dói e marcar a avaliação já com o recado pronto. É uma demonstração: nenhum pedido é enviado.",
+      fatos: ["Tratamentos que abrem no toque", "Dente que se abre na rolagem", "Arcada para marcar o dente", "Pedido com a mensagem pronta"],
+      endereco: "siteslab1.github.io/aurora-odontologia",
+      link: "https://siteslab1.github.io/aurora-odontologia/",
+      imagemPc: "assets/img/projetos/aurora-odontologia-desktop",
+      imagemPagina: "assets/img/projetos/aurora-odontologia-pagina.webp",
+      imagemCelular: "assets/img/projetos/aurora-odontologia-mobile"
+    },
+    {
+      demo: true,
+      nome: "Encaixe Móveis Planejados",
+      tipo: "Marcenaria sob medida fictícia",
+      descricao: "A cozinha se monta na tela, as cores mudam com um toque e dá para desenhar o armário na medida da parede. É uma demonstração: nenhum pedido é enviado.",
+      fatos: ["Cozinha que se monta na tela", "Três combinações de cores", "Armário 3D na sua medida", "Orçamento separado por item"],
+      endereco: "siteslab1.github.io/encaixe-moveis-planejados",
+      link: "https://siteslab1.github.io/encaixe-moveis-planejados/",
+      imagemPc: "assets/img/projetos/encaixe-moveis-planejados-desktop",
+      imagemPagina: "assets/img/projetos/encaixe-moveis-planejados-pagina.webp",
+      imagemCelular: "assets/img/projetos/encaixe-moveis-planejados-mobile"
+    },
+    {
+      demo: true,
       nome: "Lambuza Açaí",
       tipo: "Açaíteria fictícia",
       descricao: "Dá para montar o copo, ver o preço mudar na hora e escolher por tamanho ou por quilo. É uma demonstração: nenhum pedido é enviado.",
