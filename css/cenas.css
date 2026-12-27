@@ -52,7 +52,7 @@
 }
 .next-card img { aspect-ratio: 3 / 2; }
 
-/* ---------- SEÇÃO CLARA (o que é uma Landing Page) ---------- */
+/* ---------- SEÇÃO CLARA (como é o site) ---------- */
 .claro {
   --text: #10131f; --text-muted: #4d5364; --line: rgba(16, 19, 31, .13); --line-strong: rgba(16, 19, 31, .3); --ink-2: #fff;
   background: #eef1f7; color: var(--text);

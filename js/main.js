@@ -24,7 +24,7 @@ const CONFIG = {
     {
       nome: "ALT Labs",
       tipo: "Laboratório de logos e identidades visuais",
-      descricao: "Landing page para um estúdio que cria logos e identidades visuais completas, da ideia ao último detalhe da embalagem.",
+      descricao: "Site para um estúdio que cria logos e identidades visuais completas, da ideia ao último detalhe da embalagem.",
       fatos: ["Serviços", "Galeria de trabalhos com filtro", "Processo em duas etapas", "Contato pelo Instagram"],
       endereco: "siteslab1.github.io/Alt-Labs-Site",
       link: "https://siteslab1.github.io/Alt-Labs-Site/",

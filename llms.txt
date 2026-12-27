@@ -1,16 +1,16 @@
 # Sites Lab
 
-> Criamos Landing Pages sob medida para pequenos negócios no Brasil. A confecção parte de R$ 399,90. O orçamento é pedido pelo Instagram.
+> Criamos sites sob medida para pequenos negócios no Brasil. A confecção parte de R$ 399,90. O orçamento é pedido pelo Instagram.
 
 ## Páginas principais
 - [Início](https://siteslab1.github.io/sites-lab/): serviços, projetos, como funciona e dúvidas frequentes
 - [Para o seu negócio](https://siteslab1.github.io/sites-lab/nichos/): páginas por ramo de atividade
-- [Landing Page para dentistas](https://siteslab1.github.io/sites-lab/nichos/landing-page-para-dentistas/)
-- [Landing Page para restaurantes](https://siteslab1.github.io/sites-lab/nichos/landing-page-para-restaurantes/)
-- [Landing Page para salões de beleza](https://siteslab1.github.io/sites-lab/nichos/landing-page-para-saloes-de-beleza/)
-- [Landing Page para clínicas](https://siteslab1.github.io/sites-lab/nichos/landing-page-para-clinicas/)
-- [Landing Page para advogados](https://siteslab1.github.io/sites-lab/nichos/landing-page-para-advogados/)
-- [Landing Page para personal trainers](https://siteslab1.github.io/sites-lab/nichos/landing-page-para-personal-trainers/)
+- [Site para dentistas](https://siteslab1.github.io/sites-lab/nichos/site-para-dentistas/)
+- [Site para restaurantes](https://siteslab1.github.io/sites-lab/nichos/site-para-restaurantes/)
+- [Site para salões de beleza](https://siteslab1.github.io/sites-lab/nichos/site-para-saloes-de-beleza/)
+- [Site para clínicas](https://siteslab1.github.io/sites-lab/nichos/site-para-clinicas/)
+- [Site para advogados](https://siteslab1.github.io/sites-lab/nichos/site-para-advogados/)
+- [Site para personal trainers](https://siteslab1.github.io/sites-lab/nichos/site-para-personal-trainers/)
 - [Política de Privacidade](https://siteslab1.github.io/sites-lab/privacidade/)
 
 ## Contato

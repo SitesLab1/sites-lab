@@ -158,12 +158,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 .eyebrow::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--blue); }
 
-/* Título de capítulo com mistura de tamanhos */
-.h2 { font-size: var(--fs-h2); }
-.h2 .small {
-  display: block; font-size: .62em; font-style: italic; font-weight: 500;
-  letter-spacing: 0; color: var(--text-muted); margin-bottom: .25em;
-}
+/* Título de capítulo: um tamanho só por frase (o dono não gosta de pedaço pequeno + pedaço grande) */
+.h2 { font-size: var(--fs-h2); text-wrap: balance; }
 .lead { font-size: var(--fs-lead); color: var(--text-muted); max-width: 60ch; }
 
 .section-head { max-width: 760px; margin-bottom: clamp(32px, 4vw, 52px); }
@@ -360,9 +356,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .footer-hours-title { margin-top: 24px !important; }
 .footer-note { color: var(--text-muted); font-size: var(--fs-small); }
 
-/* ---------- O QUE É UMA LANDING PAGE ---------- */
-.lp-title { font-size: clamp(2rem, 4.4vw, 3.75rem); text-align: center; margin-bottom: clamp(48px, 7vw, 96px); }
-.lp-title .small { display: block; font-size: .42em; font-style: italic; color: var(--text-muted); letter-spacing: 0; margin-bottom: .3em; }
+/* ---------- COMO É O SITE ---------- */
+.lp-title { text-wrap: balance; font-size: clamp(2rem, 4.4vw, 3.75rem); text-align: center; margin-bottom: clamp(48px, 7vw, 96px); }
 .lp-grid { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(32px, 6vw, 96px); align-items: center; }
 .lp-figure { margin: 0; position: relative; }
 .lp-figure img { transform: rotate(-3deg); }
